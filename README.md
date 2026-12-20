@@ -21,3 +21,16 @@ if you dont want to extract it, you can simply install through npm with
 ```bash
 npm install @qroissant_elf/homebrewelf
 ```
+
+then find it in node_modules/@qroissant_elf/homebrewelf/archive/elf.tbz2
+
+
+### optional: install via github pkgs
+
+requires authentication with a github token that has the `read:packages` scope
+
+```bash
+npm pack @acha99-byte/homebrewelf --registry=https://npm.pkg.github.com
+tar -xzf acha99-byte-homebrewelf-*.tgz
+tar -xjf package/archive/elf.tbz2
+```
