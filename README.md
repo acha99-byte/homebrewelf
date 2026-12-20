@@ -8,4 +8,16 @@ to run this, you would have to put homebrew.elf in a subdir in sd:/wiiu/apps e.g
 
 ## extract
 
-in the releases page, simply extract the archive with tar -xjf elf.tbz2
+in the releases page, simply extract the archive with 
+
+```bash
+tar -xjf elf.tbz2
+```
+
+### package
+
+if you dont want to extract it, you can simply install through npm with
+
+```bash
+npm install @qroissant_elf/homebrewelf
+```
