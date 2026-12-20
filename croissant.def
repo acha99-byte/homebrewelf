@@ -1,0 +1,6 @@
+/* Linker symbol definitions for homebrew */
+EXTERN(__entry_menu)
+EXTERN(Menu_Main)
+
+PROVIDE(__app_version = 0x0102);        /* v1.2 */
+PROVIDE(__screen_base  = 0xF4000000);   /* OSScreen buffer base */
