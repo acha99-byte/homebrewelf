@@ -1,0 +1,7 @@
+# simple homebrew elf for the HBL
+
+this is a homebrew app that prints "hello chat" to the screen. this does not require CFW (this is very old, if u have tiramisu or still using the browser exploit u can use this but most of u guys (or even all of you) are probably on aroma)
+
+## run
+
+to run this, you would have to put homebrew.elf in a subdir in sd:/wiiu/apps e.g. sd:/wiiu/apps/simpleapp with icon.png and meta.xml, then just launch through the HBL
