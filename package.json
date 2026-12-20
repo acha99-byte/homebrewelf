@@ -1,0 +1,12 @@
+{
+  "name": "@qroissant_elf/homebrewelf",
+  "version": "1.0.0",
+  "description": "wiiu homebrew ELF archive (homebrew.elf, meta.xml, icon.png)",
+  "files": [
+    "archive/elf.tbz2"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acha99-byte/homebrewelf.git"
+  }
+}
