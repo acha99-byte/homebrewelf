@@ -5,3 +5,5 @@ src/*.o
 *.elf
 *.map
 *.tbz2
+node_modules/
+*.tgz
