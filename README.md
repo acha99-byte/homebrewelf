@@ -5,3 +5,7 @@ this is a homebrew app that prints "hello chat" to the screen. this does not req
 ## run
 
 to run this, you would have to put homebrew.elf in a subdir in sd:/wiiu/apps e.g. sd:/wiiu/apps/simpleapp with icon.png and meta.xml, then just launch through the HBL
+
+## extract
+
+in the releases page, simply extract the archive with tar -xjf elf.tbz2
