@@ -1,4 +1,5 @@
 build/
+archive/
 *.o
 src/*.o
 *.elf
