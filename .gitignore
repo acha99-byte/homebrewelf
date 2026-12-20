@@ -7,5 +7,5 @@ src/*.o
 *.tbz2
 node_modules/
 *.tgz
-packages/
+package/
 package-lock.json
