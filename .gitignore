@@ -8,3 +8,4 @@ src/*.o
 node_modules/
 *.tgz
 packages/
+package-lock.json
