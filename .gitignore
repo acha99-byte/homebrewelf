@@ -9,3 +9,4 @@ node_modules/
 *.tgz
 package/
 package-lock.json
+npmrc.gpg
