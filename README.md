@@ -30,8 +30,8 @@ then find it in node_modules/@qroissant_elf/homebrewelf/archive/elf.tbz2
 requires authentication with a github token that has the `read:packages` scope
 
 ```bash
-npm pack @acha99-byte/homebrewelf --registry=https://npm.pkg.github.com
-tar -xzf acha99-byte-homebrewelf-*.tgz
+npm pack @qroissant3-elf/homebrewelf --registry=https://npm.pkg.github.com
+tar -xzf qroissant3-elf-homebrewelf-*.tgz
 tar -xjf package/archive/elf.tbz2
 ```
 
