@@ -34,3 +34,11 @@ npm pack @acha99-byte/homebrewelf --registry=https://npm.pkg.github.com
 tar -xzf acha99-byte-homebrewelf-*.tgz
 tar -xjf package/archive/elf.tbz2
 ```
+
+### dotnet
+
+you can install package through dotnet
+
+```bash
+dotnet add package homebrewelf --version 1.0.0
+```
